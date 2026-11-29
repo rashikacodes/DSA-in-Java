@@ -55,6 +55,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0013-roman-to-integer](https://github.com/rashikacodes/DSA-in-Java/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rashikacodes/DSA-in-Java/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/rashikacodes/DSA-in-Java/tree/master/0076-minimum-window-substring) |
+| [0127-word-ladder](https://github.com/rashikacodes/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0138-copy-list-with-random-pointer](https://github.com/rashikacodes/DSA-in-Java/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/rashikacodes/DSA-in-Java/tree/master/0141-linked-list-cycle) |
 | [0229-majority-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/0229-majority-element-ii) |
@@ -94,6 +95,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rashikacodes/DSA-in-Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0076-minimum-window-substring](https://github.com/rashikacodes/DSA-in-Java/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/rashikacodes/DSA-in-Java/tree/master/0125-valid-palindrome) |
+| [0127-word-ladder](https://github.com/rashikacodes/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/rashikacodes/DSA-in-Java/tree/master/0151-reverse-words-in-a-string) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0451-sort-characters-by-frequency](https://github.com/rashikacodes/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
@@ -424,6 +426,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0101-symmetric-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/rashikacodes/DSA-in-Java/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rashikacodes/DSA-in-Java/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0127-word-ladder](https://github.com/rashikacodes/DSA-in-Java/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/rashikacodes/DSA-in-Java/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/rashikacodes/DSA-in-Java/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/rashikacodes/DSA-in-Java/tree/master/0200-number-of-islands) |
@@ -506,4 +509,8 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/rashikacodes/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/rashikacodes/DSA-in-Java/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
