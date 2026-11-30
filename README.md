@@ -44,6 +44,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [1004-max-consecutive-ones-iii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rashikacodes/DSA-in-Java/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rashikacodes/DSA-in-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/rashikacodes/DSA-in-Java/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1901-find-a-peak-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1901-find-a-peak-element-ii) |
@@ -141,6 +142,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0733-flood-fill](https://github.com/rashikacodes/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/rashikacodes/DSA-in-Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1901-find-a-peak-element-ii) |
 ## Monotonic Stack
 |  |
@@ -448,6 +450,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/rashikacodes/DSA-in-Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Prefix Sum
 |  |
 | ------- |
