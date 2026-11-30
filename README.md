@@ -46,6 +46,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rashikacodes/DSA-in-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/rashikacodes/DSA-in-Java/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1901-find-a-peak-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1901-find-a-peak-element-ii) |
 ## Hash Table
@@ -143,6 +144,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0994-rotting-oranges](https://github.com/rashikacodes/DSA-in-Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1901-find-a-peak-element-ii) |
 ## Monotonic Stack
 |  |
@@ -177,6 +179,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0621-task-scheduler](https://github.com/rashikacodes/DSA-in-Java/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/rashikacodes/DSA-in-Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rashikacodes/DSA-in-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 ## Two Pointers
 |  |
 | ------- |
@@ -312,6 +315,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0875-koko-eating-bananas](https://github.com/rashikacodes/DSA-in-Java/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rashikacodes/DSA-in-Java/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Tree
 |  |
@@ -410,6 +414,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 ## Manacher
 |  |
 | ------- |
@@ -451,6 +456,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0994-rotting-oranges](https://github.com/rashikacodes/DSA-in-Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -484,6 +490,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0547-number-of-provinces](https://github.com/rashikacodes/DSA-in-Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/rashikacodes/DSA-in-Java/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -521,4 +528,8 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | ------- |
 | [0126-word-ladder-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/rashikacodes/DSA-in-Java/tree/master/0127-word-ladder) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
