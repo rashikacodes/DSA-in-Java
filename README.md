@@ -120,6 +120,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0678-valid-parenthesis-string](https://github.com/rashikacodes/DSA-in-Java/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rashikacodes/DSA-in-Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/rashikacodes/DSA-in-Java/tree/master/0877-stone-game) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rashikacodes/DSA-in-Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Stack
 |  |
 | ------- |
@@ -503,11 +504,13 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0785-is-graph-bipartite](https://github.com/rashikacodes/DSA-in-Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rashikacodes/DSA-in-Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/rashikacodes/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rashikacodes/DSA-in-Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/rashikacodes/DSA-in-Java/tree/master/0207-course-schedule) |
 | [0802-find-eventual-safe-states](https://github.com/rashikacodes/DSA-in-Java/tree/master/0802-find-eventual-safe-states) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rashikacodes/DSA-in-Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -537,8 +540,10 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/rashikacodes/DSA-in-Java/tree/master/1631-path-with-minimum-effort) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rashikacodes/DSA-in-Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rashikacodes/DSA-in-Java/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1976-number-of-ways-to-arrive-at-destination](https://github.com/rashikacodes/DSA-in-Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 <!---LeetCode Topics End-->
