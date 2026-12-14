@@ -36,6 +36,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0542-01-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/rashikacodes/DSA-in-Java/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/rashikacodes/DSA-in-Java/tree/master/0704-binary-search) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/rashikacodes/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0778-swim-in-rising-water](https://github.com/rashikacodes/DSA-in-Java/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/rashikacodes/DSA-in-Java/tree/master/0875-koko-eating-bananas) |
@@ -68,6 +69,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0496-next-greater-element-i](https://github.com/rashikacodes/DSA-in-Java/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/rashikacodes/DSA-in-Java/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rashikacodes/DSA-in-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/rashikacodes/DSA-in-Java/tree/master/0992-subarrays-with-k-different-integers) |
@@ -105,6 +107,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0451-sort-characters-by-frequency](https://github.com/rashikacodes/DSA-in-Java/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/rashikacodes/DSA-in-Java/tree/master/0678-valid-parenthesis-string) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rashikacodes/DSA-in-Java/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rashikacodes/DSA-in-Java/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Dynamic Programming
@@ -170,6 +173,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0455-assign-cookies](https://github.com/rashikacodes/DSA-in-Java/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0621-task-scheduler](https://github.com/rashikacodes/DSA-in-Java/tree/master/0621-task-scheduler) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rashikacodes/DSA-in-Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/rashikacodes/DSA-in-Java/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -418,6 +422,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0589-n-ary-tree-preorder-traversal](https://github.com/rashikacodes/DSA-in-Java/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rashikacodes/DSA-in-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/rashikacodes/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/rashikacodes/DSA-in-Java/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/rashikacodes/DSA-in-Java/tree/master/0778-swim-in-rising-water) |
@@ -462,6 +467,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0547-number-of-provinces](https://github.com/rashikacodes/DSA-in-Java/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rashikacodes/DSA-in-Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rashikacodes/DSA-in-Java/tree/master/0662-maximum-width-of-binary-tree) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [0733-flood-fill](https://github.com/rashikacodes/DSA-in-Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/rashikacodes/DSA-in-Java/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/rashikacodes/DSA-in-Java/tree/master/0778-swim-in-rising-water) |
@@ -506,6 +512,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0130-surrounded-regions](https://github.com/rashikacodes/DSA-in-Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rashikacodes/DSA-in-Java/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rashikacodes/DSA-in-Java/tree/master/0547-number-of-provinces) |
+| [0721-accounts-merge](https://github.com/rashikacodes/DSA-in-Java/tree/master/0721-accounts-merge) |
 | [0778-swim-in-rising-water](https://github.com/rashikacodes/DSA-in-Java/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/rashikacodes/DSA-in-Java/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/rashikacodes/DSA-in-Java/tree/master/1020-number-of-enclaves) |
