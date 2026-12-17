@@ -25,6 +25,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0130-surrounded-regions](https://github.com/rashikacodes/DSA-in-Java/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/rashikacodes/DSA-in-Java/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/rashikacodes/DSA-in-Java/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/rashikacodes/DSA-in-Java/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/rashikacodes/DSA-in-Java/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/rashikacodes/DSA-in-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/rashikacodes/DSA-in-Java/tree/master/0229-majority-element-ii) |
@@ -123,6 +124,7 @@ This repository contains my Java solutions to LeetCode Data Structures and Algor
 | [0085-maximal-rectangle](https://github.com/rashikacodes/DSA-in-Java/tree/master/0085-maximal-rectangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/rashikacodes/DSA-in-Java/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/rashikacodes/DSA-in-Java/tree/master/0152-maximum-product-subarray) |
+| [0198-house-robber](https://github.com/rashikacodes/DSA-in-Java/tree/master/0198-house-robber) |
 | [0542-01-matrix](https://github.com/rashikacodes/DSA-in-Java/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/rashikacodes/DSA-in-Java/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/rashikacodes/DSA-in-Java/tree/master/0787-cheapest-flights-within-k-stops) |
